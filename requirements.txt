@@ -1,0 +1,13 @@
+# Dota 2 Rank Checker - Python Dependencies
+
+# Web framework
+streamlit>=1.28.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Data manipulation
+pandas>=2.0.0
+
+# Optional: For better performance
+numpy>=1.24.0
